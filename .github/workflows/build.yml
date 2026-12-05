@@ -89,7 +89,5 @@ jobs:
           merge-multiple: true
       - uses: softprops/action-gh-release@v3
         with:
-          files: |
-            dist/**/*.whl
-            dist/**/*.zip
+          files: dist/**/*.zip
           generate_release_notes: true
